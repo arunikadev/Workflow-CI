@@ -1,0 +1,12 @@
+name: telco-churn-ci
+
+conda_env: conda.yaml
+
+entry_points:
+  main:
+    parameters:
+      n_estimators: {type: int, default: 150}
+      max_depth: {type: int, default: 10}
+      min_samples_split: {type: int, default: 5}
+      dataset_dir: {type: str, default: "telco_churn_preprocessing"}
+    command: "python modelling.py --n_estimators {n_estimators} --max_depth {max_depth} --min_samples_split {min_samples_split} --dataset_dir {dataset_dir}"
