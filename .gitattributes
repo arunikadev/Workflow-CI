@@ -1,0 +1,2 @@
+# Exclude generated MLflow artifacts from GitHub Linguist language statistics
+model_artifacts/** linguist-generated=true
